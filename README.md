@@ -1,5 +1,11 @@
 # Client Craft Visual Builder for Umbraco
 
+[![NuGet](https://img.shields.io/nuget/v/ClientCraft.VisualBuilder.Umbraco?label=NuGet&color=3544B1)](https://www.nuget.org/packages/ClientCraft.VisualBuilder.Umbraco)
+[![Downloads](https://img.shields.io/nuget/dt/ClientCraft.VisualBuilder.Umbraco?label=downloads&color=3544B1)](https://www.nuget.org/packages/ClientCraft.VisualBuilder.Umbraco)
+[![Umbraco 17 LTS](https://img.shields.io/badge/Umbraco-17%20LTS-3544B1)](https://marketplace.umbraco.com/package/clientcraft.visualbuilder.umbraco)
+[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/)
+[![MIT license](https://img.shields.io/badge/license-MIT-2E7D32)](https://github.com/ClientCraft/visual-builder/blob/main/LICENSE)
+
 **Edit your Umbraco pages the way they look.** Your real page, rendered by your own templates, becomes the editor. Click
 a headline and type. Drag a section somewhere else. Restyle it for phones. Then press Umbraco's own **Save and publish**.
 
@@ -8,11 +14,19 @@ No new document types. No content migration. No lock-in. Your blocks, your templ
 ![Editing a live Umbraco page in the Visual Builder](https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/hero-edit.gif)
 
 ```bash
-dotnet add package ClientCraft.VisualBuilder.Umbraco --prerelease
+dotnet add package ClientCraft.VisualBuilder.Umbraco
 ```
 
-> **Public beta.** Running on real sites today. Tell us what works, what breaks and what you miss in
-> [GitHub issues](https://github.com/ClientCraft/visual-builder/issues/new/choose). We read every one.
+Two more lines and you're editing: see [Install](#install). Free and MIT licensed.
+
+## Why editors and developers like it
+
+- **Editors see what visitors see.** No more guessing which form field is which section of the page.
+- **Developers keep control.** It works with the Block Grid and Block List types and views you already have. Nothing in
+  your schema changes, and editors can only insert blocks your grid allows.
+- **Umbraco stays Umbraco.** Saving, publishing, permissions, scheduling and version history are Umbraco's own. One
+  click switches back to the standard Content view.
+- **Design stays on brand.** A site-wide design library gives editors your colours, type and spacing instead of hex codes.
 
 ---
 
@@ -104,13 +118,20 @@ and the library won't publish a deletion that pages still depend on.
 
 ## Install
 
-**Requirements:** .NET 10 and Umbraco 17.7.1 or later (below 18).
+| | Supported |
+| --- | --- |
+| Umbraco | 17.7.1 or later, below 18 (17 LTS) |
+| .NET | 10 |
+| Content | Block Grid and Block List, on any document type with a template |
+| Backoffice | Desktop browsers |
+
+**1. Add the package** to your Umbraco web project:
 
 ```bash
-dotnet add package ClientCraft.VisualBuilder.Umbraco --prerelease
+dotnet add package ClientCraft.VisualBuilder.Umbraco
 ```
 
-Switch it on in `appsettings.json`:
+**2. Switch it on** in `appsettings.json`:
 
 ```json
 {
@@ -120,7 +141,7 @@ Switch it on in `appsettings.json`:
 }
 ```
 
-Add one line inside your layout's `<head>`:
+**3. Add one line** inside your layout's `<head>`:
 
 ```cshtml
 @await Html.VisualBuilder().RenderAssets()
@@ -133,7 +154,8 @@ the Block Grid and Block List blocks you already have.
 
 ## Build with AI and live data (with Client Craft)
 
-Install the **ClientCraft** package (which includes the Visual Builder) to connect the site to a Client Craft workspace:
+Install the **[ClientCraft](https://www.nuget.org/packages/ClientCraft)** package (which includes the Visual Builder) to
+connect the site to a Client Craft workspace:
 
 - **Build with AI:** describe a change ("add a pricing section with three plans") and it appears on the canvas as an
   unsaved change you review, keep or undo. Nothing is saved or published until you say so. Uses your workspace's AI
@@ -148,15 +170,12 @@ The Visual Builder works fully without Client Craft. These features are shown as
 - It doesn't save or publish on its own. Umbraco's Save and Publish are the only way changes leave the editor.
 - It doesn't replace Umbraco. Every page can still be edited in Umbraco's own Content view.
 
-## Beta notes
+## Feedback and support
 
-- Running on real sites on Umbraco 17.7 and 17.8, including sites built by other agencies with their own blocks.
-- The backoffice editor is built for desktop screens.
-- On our list: a publish summary dialog, editing the shared header and footer on the canvas, and version history inside
-  the design library.
-
-Feedback, bugs and ideas: [open an issue on GitHub](https://github.com/ClientCraft/visual-builder/issues/new/choose).
+- Bugs and ideas: [open an issue on GitHub](https://github.com/ClientCraft/visual-builder/issues/new/choose). We read
+  every one.
+- What's new in each version: [releases](https://github.com/ClientCraft/visual-builder/releases).
 
 ## License
 
-MIT © Client Craft
+[MIT](https://github.com/ClientCraft/visual-builder/blob/main/LICENSE) © Client Craft

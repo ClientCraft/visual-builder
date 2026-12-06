@@ -1,0 +1,73 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Client Craft Visual Builder",
+  "Category": "Editor Tools",
+  "LicenseTypes": [
+    "Free"
+  ],
+  "PackageType": "Package",
+  "Tags": [
+    "visual editor",
+    "page builder",
+    "block grid",
+    "block list",
+    "inline editing",
+    "drag and drop",
+    "responsive",
+    "design system",
+    "design tokens",
+    "wysiwyg"
+  ],
+  "AuthorDetails": {
+    "Name": "Client Craft",
+    "Description": "Client Craft builds a CRM, client portal and website platform on Umbraco.",
+    "Url": "https://client-craft.com/",
+    "ImageUrl": "https://github.com/ClientCraft.png"
+  },
+  "DocumentationUrl": "https://github.com/ClientCraft/visual-builder#readme",
+  "IssueTrackerUrl": "https://github.com/ClientCraft/visual-builder/issues",
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/hero-edit.gif",
+      "Caption": "Edit the real rendered page inside the backoffice"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/inline-edit.gif",
+      "Caption": "Type straight onto the page"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/insert-block.gif",
+      "Caption": "Insert your own block types and watch them take shape"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/drop-cues.gif",
+      "Caption": "Drop cues show where a block lands, and where it isn't allowed"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/layers-select.gif",
+      "Caption": "Layers: the whole page as a tree"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/device-sizes.gif",
+      "Caption": "Style each screen size separately"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/ClientCraft/visual-builder/main/media/design-library.gif",
+      "Caption": "One design library for colours, type and spacing"
+    }
+  ],
+  "PackagesByAuthor": [
+    "ClientCraft"
+  ],
+  "RelatedPackages": [
+    {
+      "PackageId": "ClientCraft",
+      "Description": "Adds Build with AI and Client Craft data sources to the Visual Builder.",
+      "GroupTitle": "Works with"
+    },
+    {
+      "PackageId": "Umbraco.Community.BlockPreview",
+      "Description": "Renders block previews; installed with the Visual Builder."
+    }
+  ]
+}
