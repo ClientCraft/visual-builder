@@ -67,7 +67,7 @@
     },
     {
       "PackageId": "Umbraco.Community.BlockPreview",
-      "Description": "Renders block previews; installed with the Visual Builder."
+      "Description": "Optional: rich previews of Visual Builder blocks in Umbraco's Content view."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [![NuGet](https://img.shields.io/nuget/v/ClientCraft.VisualBuilder.Umbraco?label=NuGet&color=3544B1)](https://www.nuget.org/packages/ClientCraft.VisualBuilder.Umbraco)
 [![Downloads](https://img.shields.io/nuget/dt/ClientCraft.VisualBuilder.Umbraco?label=downloads&color=3544B1)](https://www.nuget.org/packages/ClientCraft.VisualBuilder.Umbraco)
-[![Umbraco 17 LTS](https://img.shields.io/badge/Umbraco-17%20LTS-3544B1)](https://marketplace.umbraco.com/package/clientcraft.visualbuilder.umbraco)
+[![Umbraco 17 and 18](https://img.shields.io/badge/Umbraco-17%20%7C%2018-3544B1)](https://marketplace.umbraco.com/package/clientcraft.visualbuilder.umbraco)
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/)
 [![MIT license](https://img.shields.io/badge/license-MIT-2E7D32)](https://github.com/ClientCraft/visual-builder/blob/main/LICENSE)
 
@@ -120,7 +120,7 @@ and the library won't publish a deletion that pages still depend on.
 
 | | Supported |
 | --- | --- |
-| Umbraco | 17.7.1 or later, below 18 (17 LTS) |
+| Umbraco | 17 (17.7.1 or later) and 18: the same package version works on both |
 | .NET | 10 |
 | Content | Block Grid and Block List, on any document type with a template |
 | Backoffice | Desktop browsers |
@@ -149,6 +149,17 @@ dotnet add package ClientCraft.VisualBuilder.Umbraco
 
 Run the site and open any page in the backoffice: the Visual Builder opens instead of the Content view. It works with
 the Block Grid and Block List blocks you already have.
+
+To turn it off and go back to Umbraco's own Content view, set this in `appsettings.json` (your content and templates
+are not changed):
+
+```json
+{
+  "ClientCraft": {
+    "VisualBuilder": { "Enabled": false }
+  }
+}
+```
 
 ---
 
